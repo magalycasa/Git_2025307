@@ -11,6 +11,6 @@ package com.mycompany.git_2025307;
 public class Git_2025307 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println(" Magaly_Lisbeth_Casa_Mamani - 2025307 ");
     }
 }
